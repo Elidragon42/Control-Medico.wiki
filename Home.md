@@ -1,0 +1,1 @@
+El objetivo de este proyecto es poder satisfacer la necesidad de el cliente en el apartado de los procedimientos medios el objetivo es que de una manera mas automatizada y cómoda el cliente pueda ver cuando se hizo el procedimiento medico y la fecha de revisión
